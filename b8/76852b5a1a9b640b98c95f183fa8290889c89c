@@ -1,0 +1,19 @@
+packages/gemini-acp-opencode/test/opencode2.test.mjs
+  s_d9055b293829d0::t_6d696bc74c7608 435-436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b876852b5a1a9b640b98c95f183fa8290889c89c",
+  "prompts": {},
+  "sessions": {
+    "s_d9055b293829d0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d43ca75e7ffeLtMD6mguUNuJtb",
+        "model": "claude-opus-5-6@300k"
+      },
+      "human_author": "Jérôme Wirsztel <jeromewir@users.noreply.github.com>"
+    }
+  }
+}
