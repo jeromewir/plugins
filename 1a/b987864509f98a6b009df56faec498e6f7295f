@@ -1,0 +1,414 @@
+packages/gemini-decision/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_dbaf3a784e5fd8 530
+packages/trae/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_ec20080c3ee523 530
+packages/agnes/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79c55fe34fa8c2 530
+packages/raccoon/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/astudio/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/mistral-vibe/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_db91af12bcd969 530
+packages/minimax-design-auth/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_b3d2aa9c71dbc8 530
+packages/stepfun-studio/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/sub2api-account/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_fc87b5e8168387 530
+packages/v0/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_114972283b58e0 530
+packages/zen-free/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_9ba1a77ebf3d2a 530
+packages/colab/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/catpaw/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_e84bf075235c90 530
+packages/autoclaw/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/elevenlabs/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_6e27ab3a73cf28 530
+packages/kimi-work/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_8ab70f722000b3 530
+packages/antigravity/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_77ebbe65dd3653 530
+packages/mobook/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_32f3043f91ee8f 530
+packages/sakana/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_f797457f60ceff 530
+packages/doubao-work/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_242b5408e1381e 530
+packages/mclaw/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/qwen-token-plan-cookie/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_04c490d4a74dfe 530
+packages/omp-pass/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_6ebc715b94cfcc 530
+packages/zed/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/zcode/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_ed7418d933ecb4 530
+packages/stepcode/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_b94268640ad230 530
+packages/tabbit/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gemini-acp-opencode/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_35788faa54f2f7 530
+packages/qoder/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_1f85ffc5586d1b 530
+packages/river/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/copilot/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/tabbit/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_476580266f8063 530
+packages/gemini-acp-opencode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gumloop/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/subq/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/zed/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_1a4c23709dc910 530
+packages/mclaw/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_8e74f13402b28b 530
+packages/sensenova/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_8f573474c706bb 530
+scripts/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_1433b7b744b4b5 530
+packages/cursor/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_ea670e8c35c524 530
+packages/cloudflare-workers-ai/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_9628e4fff45a06 530
+packages/mistral-vibe/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gemini-decision/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/agnes/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/openai-decisions/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/orcaterm/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/doubao-work/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/minimax-design-auth/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/agnes-code/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/openai-decisions/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_b23e126fbacbaa 530
+packages/astudio/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_c9e4be2e9f25b3 530
+packages/inkstone/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_426a6802877e27 530
+packages/elevenlabs/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/sap-aicore/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gcp-ai/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/raccoon/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_4db278889226cd 530
+packages/v0/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/stepcode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/zen-free/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/joycode/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_90fbc2c71329b3 530
+scripts/opencode2.test.mjs
+  s_d9055b293829d0::t_71109a3a00ee4f 294-311,313-325
+  s_d9055b293829d0::t_c61492c7aa3d32 312
+packages/deveco/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_36ab49c91a9bb2 530
+packages/antigravity/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/kiro/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_07610f64ceb513 530
+packages/gumloop/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_8bc9fb3e4a6c63 530
+packages/trae/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/colab/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_1db049855b78d0 530
+packages/cline/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_2acec5f8e7f97d 530
+packages/zcode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/stepfun-studio/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_09629e6363abbd 530
+packages/grok/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_96635e78ea6196 530
+packages/loomy/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/mobook/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/meoo/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/commandcode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/nous/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_707e82265f5dfd 530
+packages/sensenova/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/joycode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/agy-tui/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c347fe10359b78 530
+packages/autoclaw/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_e1614956631dc2 530
+packages/sap-aicore/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_772f5ba5604331 530
+packages/gcp-ai/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_44c13d780795a1 530
+packages/agy-tui/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/qoder/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/inferyard/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gemini-web/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_36e335cccc9d45 530
+packages/kimi-work/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/warp/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/catpaw/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/bailucode/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_b78baf58a73d02 530
+packages/factory/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/warp/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_788170e1e7cbe7 530
+packages/workbuddy/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/meoo/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_9cd35573946da5 530
+packages/comate/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/atomcode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/omp-pass/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/deveco/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/agnes-code/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_fdb6dd65951068 530
+packages/mimo/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_e8becba2414500 530
+packages/commandcode/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_51c8ecee21cf38 530
+packages/inferyard/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_14f7da5f77df9e 530
+packages/minimax/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_4c80bccea9963d 530
+packages/comate/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_6c505c1c69fad6 530
+packages/nous/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/agy-cli/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_54ba6183b10a83 530
+packages/sakana/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/cloudflare-workers-ai/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/kiro/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/mimo/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/grok/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/gemini-web/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/bailucode/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/codearts/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/opendesign/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_0217992f55f851 530
+packages/sub2api-account/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/factory/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_29b8af2206d9ae 530
+packages/subq/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_7d236ef582a92d 530
+packages/workbuddy/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_c1e48ca68873e9 530
+packages/copilot/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_031444e276dadf 530
+packages/agy-cli/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/minimax/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/opendesign/package.json
+  s_d9055b293829d0::t_79eac8646f874c 4
+packages/codearts/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_e060af16907d73 530
+packages/orcaterm/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_28120aed92581d 530
+packages/cline/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/river/opencode2.mjs
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c422d69356c67e 530
+packages/qwen-token-plan-cookie/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/loomy/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_7bcc811dc76d2e 530
+packages/cursor/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/inkstone/package.json
+  s_d9055b293829d0::t_79eac8646f874c 3
+packages/atomcode/opencode2.mjs
+  s_d9055b293829d0::t_79eac8646f874c 43-47,54-55,519-522,527-529
+  s_d9055b293829d0::t_c61492c7aa3d32 48-53,517-518,523-526
+  s_d9055b293829d0::t_95d534c1bca874 530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ab987864509f98a6b009df56faec498e6f7295f",
+  "prompts": {},
+  "sessions": {
+    "s_d9055b293829d0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d43ca75e7ffeLtMD6mguUNuJtb",
+        "model": "claude-opus-5-6@300k"
+      },
+      "human_author": "Jérôme Wirsztel <jeromewir@users.noreply.github.com>"
+    }
+  }
+}
