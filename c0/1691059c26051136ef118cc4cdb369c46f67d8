@@ -1,0 +1,218 @@
+packages/orcaterm/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_f9ebae5c5cdc2b 552
+packages/v0/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_3074bc8c74b98f 552
+packages/warp/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_8b1a2ac6f01261 552
+packages/inferyard/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_5bf060a1498192 552
+packages/qwen-token-plan-cookie/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_b2607add2a5403 552
+packages/doubao-work/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_d81616cb2ea106 552
+packages/atomcode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_f6bba8f579993c 552
+packages/factory/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_279c6757b61ccc 552
+scripts/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_5e55586843c626 552
+packages/trae/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_f93d0d3dfc1886 552
+packages/subq/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_c46c290a9353c3 552
+packages/openai-decisions/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_0e1f63286f223a 552
+packages/deveco/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_900f75f3f2efea 552
+packages/astudio/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_4e591f69d5427b 552
+packages/omp-pass/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_4c2f905dbd287f 552
+packages/grok/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_aebb48fa8b31a4 552
+packages/gemini-web/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_6250414834eb1f 552
+packages/sap-aicore/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_33e4288e51f7e8 552
+packages/gcp-ai/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_c76d5c26bb29c9 552
+packages/joycode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_7294c5a129fda8 552
+packages/minimax-design-auth/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_e9bcf9cfccbd40 552
+packages/workbuddy/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_ff7e941befb7ce 552
+packages/zed/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_77951269443454 552
+packages/zcode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_99bb8b7b264675 552
+packages/commandcode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_a8a68e047f85be 552
+packages/stepcode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_3a8d5c5a611fd9 552
+packages/tabbit/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_3bf772d3b8bcd5 552
+packages/cursor/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_65bb4f37e5e7e6 552
+packages/raccoon/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_dc58e97c4b2912 552
+packages/agy-tui/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_c87e10552d3866 552
+packages/elevenlabs/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_f4e587b37ef7b1 552
+packages/sakana/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_a89a989d0cb757 552
+packages/stepfun-studio/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_89fbd3a81fcb4a 552
+packages/agnes-code/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_e358b9834834e1 552
+packages/colab/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_e0fe2f4abe76b4 552
+packages/zen-free/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_cccc76742d6009 552
+packages/sub2api-account/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_ce73f21a65e577 552
+packages/bailucode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_6dec1c0937c071 552
+packages/inkstone/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_7505c637bab603 552
+packages/cloudflare-workers-ai/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_fd128bae027982 552
+packages/mimo/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_af276de5a1ff4a 552
+packages/mistral-vibe/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_b778f8f45ea016 552
+packages/comate/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_4c3886f035d1e5 552
+packages/cline/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_1611ae9f2dd5dd 552
+packages/gemini-decision/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_9a177eba991ac7 552
+packages/kiro/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_f553471fa6ba60 552
+packages/mobook/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_23373d550a6723 552
+packages/nous/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_e1078352871ba4 552
+packages/meoo/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_b023a1e1ac3892 552
+packages/autoclaw/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_eee4b479042985 552
+packages/minimax/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_2d3ee82d1ab578 552
+packages/agnes/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_c38561749a46a2 552
+packages/loomy/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_4e137538618faa 552
+packages/opendesign/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_21b7c17ffce151 552
+scripts/opencode2.test.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 65,484-493
+  s_d2f87e83590e84::t_dfae932312c979 494-495
+packages/antigravity/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_48c32dc23c86bf 552
+packages/gumloop/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_938c8263349e14 552
+packages/gemini-acp-opencode/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_a5da49de2b61e6 552
+packages/sensenova/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_290a1a2b855eda 552
+packages/mclaw/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_ed0b0f2e09f91f 552
+packages/kimi-work/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_bddac7fa5b8f9b 552
+packages/codearts/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_5facde7c745681 552
+packages/copilot/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_1318bed3937306 552
+packages/agy-cli/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_3caa4943d9f166 552
+packages/qoder/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_db47f0438003ec 552
+packages/river/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_fafa036925d647 552
+packages/catpaw/opencode2.mjs
+  s_d2f87e83590e84::t_c49da263101f9a 13,15-16,531-551
+  s_d2f87e83590e84::t_6c65656515b2a0 552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c01691059c26051136ef118cc4cdb369c46f67d8",
+  "prompts": {},
+  "sessions": {
+    "s_d2f87e83590e84": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3ed40a25ffe1oyjoui3YPCLHx",
+        "model": "auto-smart-intelligence"
+      },
+      "human_author": "Jérôme Wirsztel <jeromewir@users.noreply.github.com>"
+    }
+  }
+}
